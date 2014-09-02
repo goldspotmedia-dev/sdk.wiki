@@ -7,5 +7,5 @@
 
 ### SDK導入ガイド
 
-* [iOS SDK](iOSSDK_Manual)
+* [iOS SDK](iOSSDK_Manual_Main)
 * Android SDK
