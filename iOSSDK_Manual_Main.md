@@ -49,7 +49,7 @@ Xcodeメニューのファイルから、「ファイルを追加」でダウン
 
 * XML形式の広告データをNSDataで、Dictionary形式で広告枠設定を渡して広告View生成
 
-    `- (UIView*) getZoneView:(NSString*)zoneId`
+    `- (void) createAdFromXmlData:(NSData*)xmlData  adsSettings:(NSDictionary*)adsSettings`
 
 * 指定した広告Viewの取得
 
