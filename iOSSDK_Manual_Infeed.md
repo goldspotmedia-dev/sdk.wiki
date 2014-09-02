@@ -1,4 +1,4 @@
-# GoldSpotMedia iOS SDK Infeed型広告 実装手順
+# iOS SDK Infeed型広告 実装手順
 
 **ヘッダーファイル**  
 
