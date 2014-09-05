@@ -18,6 +18,7 @@
     param_ = [NSMutableDictionary dictionary];
     NSMutableDictionary *setting = [NSMutableDictionary dictionary];
     setting[@"zone"] = @"1"; //Zone
+    setting[@"adtype"] = @(kGSM_AdType_Infeed);
     setting[@"defaultorientation"] = @(kGSM_Orientaion_Landscape); //フル画面時のデフォルト向き
     setting[@"defaultvolume"] = @(0); //動画のミュート(0:mute 1:unmute)
     setting[@"x"] = @"0"; //広告枠のx座標
