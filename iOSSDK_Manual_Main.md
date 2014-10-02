@@ -11,6 +11,7 @@
 Xcodeメニューのファイルから、「ファイルを追加」でダウンロードしたSDKをフォルダ毎選択し、  
 ファイルを追加してください。  
 ※最新のSDKはGitコマンドでダウンロードするか  
+https://github.com/goldspotmedia-dev/sdk/archive/master.zip
 からダウンロードしてください。  
 
 ##### 2. 必要なframeworkをプロジェクトに追加  
