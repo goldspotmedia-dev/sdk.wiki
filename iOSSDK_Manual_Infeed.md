@@ -20,12 +20,10 @@
     setting[@"zone"] = @"1"; //Zone
     setting[@"adtype"] = @(kGSM_AdType_Infeed);
     setting[@"defaultorientation"] = @(kGSM_Orientaion_Landscape); //フル画面時のデフォルト向き
-    setting[@"defaultvolume"] = @(0); //動画のミュート(0:mute 1:unmute)
     setting[@"x"] = @"0"; //広告枠のx座標
     setting[@"y"] = @"0"; //広告枠のy座標
     setting[@"w"] = @"320"; //広告枠の幅
     setting[@"h"] = @"180"; //広告枠の高さ
-    setting[@"playambient"] = @YES;
     param_[@"ad"] = setting;
     GSMMovieManager.manager.delegate = self;
 
