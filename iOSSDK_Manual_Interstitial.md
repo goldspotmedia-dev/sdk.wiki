@@ -10,6 +10,7 @@
 1. 広告枠の用意
 2. 広告リクエスト
 3. 広告Viewの表示
+4. 広告Viewの削除
 
 （例文）
 
@@ -33,4 +34,10 @@
     {
         //手順3
         [GSMMovieManager.manager showAd:@"1"];
+    }
+
+    - (void)gsmCloseInterstitial:(NSString*)zone adtype:(GSM_AD_TYPE)adtype
+    {
+        //手順4
+        [GSMMovieManager.manager removeZone:@"1"];
     }
