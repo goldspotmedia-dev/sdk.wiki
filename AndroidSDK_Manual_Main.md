@@ -89,6 +89,10 @@ AndroidManifest.xmlに以下の記述を追加してください。
 
     `public void gsmMoviePrepared(String zoneId)`
 
+* 動画を最後まで再生した
+
+    `public abstract void gsmMoviePlayend(String zoneId)`
+
 * 動画画面起動(Interstitial枠の場合のみ)
 
     `public void gsmMovieShowFullScreen(String zoneId)`
