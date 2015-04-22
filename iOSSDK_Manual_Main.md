@@ -18,21 +18,25 @@ https://github.com/goldspotmedia-dev/sdk/archive/master.zip
 
 以下のframeworkをプロジェクトに追加してください。  
 * AdSupport.framework
-* AVFoundation.framework
 * CFNetwork.framework
 * CoreGraphics.framework
 * CoreMedia.framework
 * CoreTelephony.framework
+* MediaPlayer.framework
 * Social.framework
 * StoreKit.framework
 * SystemConfiguration.framework
 
 
+##### 3. OtherLinkerFlagの指定
+
+プロジェクトのBuild SettingsにてOtherLinkerFlagに `-ObjC` を指定してください。
+
 
 **広告の表示方法(Infeed型、Interstitial型、Overlay型)に限らず上記手順は共通となります。**
 
 
-##### 3. 広告枠の設定  
+##### 4. 広告枠の設定  
 
 * [Infeed型広告](iOSSDK_Manual_Infeed)
 * [Interstitial型広告 / Overlay型広告](iOSSDK_Manual_Interstitial)
