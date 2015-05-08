@@ -18,6 +18,7 @@ https://github.com/goldspotmedia-dev/sdk/archive/master.zip
 
 以下のframeworkをプロジェクトに追加してください。  
 * AdSupport.framework
+* AVFoundation.framework
 * CFNetwork.framework
 * CoreGraphics.framework
 * CoreMedia.framework
