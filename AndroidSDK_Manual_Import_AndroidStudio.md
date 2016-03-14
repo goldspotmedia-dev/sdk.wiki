@@ -4,6 +4,7 @@
 
 `dependencies {
     compile(name:'gsm', ext:'aar')
+    compile 'com.google.android.gms:play-services-base:8.4.0'
 }
 repositories{
     flatDir{
