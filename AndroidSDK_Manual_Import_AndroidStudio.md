@@ -3,7 +3,7 @@
 build.gradleに以下の記述を追加してください。
 
     repositories {
-	maven { url 'http://goldspotmediajapan.github.io/gsm-sdk-android/repository' }
+        maven { url 'http://goldspotmediajapan.github.io/gsm-sdk-android/repository' }
     }
     dependencies {
         compile 'com.gsm.movie:gsm:1.1.1'  
