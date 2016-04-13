@@ -1,13 +1,11 @@
 ## インポート手順（for AndroidStudio）
 
-プロジェクト内libsディレクトリ `gsm.aar` ファイルをコピーし、build.gradleに以下の記述を追加してください。
+build.gradleに以下の記述を追加してください。
 
-    dependencies {
-        compile(name:'gsm', ext:'aar')  
-        compile 'com.google.android.gms:play-services-base:8.4.0'
+    repositories {
+	maven { url 'http://goldspotmediajapan.github.io/gsm-sdk-android/repository' }
     }
-    repositories{
-        flatDir{
-            dirs 'libs'
-        }
+    dependencies {
+        compile 'com.gsm.movie:gsm:1.1.1'  
+        compile 'com.google.android.gms:play-services-base:8.4.0'
     }
