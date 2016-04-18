@@ -66,3 +66,8 @@
 
 * Android SDK 1.1.1リリース
  * MavenRepository対応
+
+#### ver 1.1.2 (2016/4/18)
+
+* Android SDK 1.1.2リリース
+ * ライブラリの依存関係を整理
