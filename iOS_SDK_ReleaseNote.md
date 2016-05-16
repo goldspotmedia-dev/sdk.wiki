@@ -130,3 +130,8 @@
 * iOS SDK 1.1.0.11リリース
  * IPv6ネットワーク対応
  * Reachabilityの最新化
+
+#### ver 1.1.0.12 (2016/05/16)
+
+* iOS SDK 1.1.0.12リリース
+ * Reachabilityの最新化 追加対応
